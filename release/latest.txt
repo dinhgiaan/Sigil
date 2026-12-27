@@ -1,4 +1,4 @@
-version=0.1.1
-file=SigilVN-0.1.1.exe
-sha256=17bc80b25d75421888d071ef301fef73db4f115d3ed694315729d11969ae0a84
-notes=Gõ được ngay trong cửa sổ Sigil, thanh báo ở góc phải dưới, tìm thấy app trong Start Menu.
+version=0.1.2
+file=SigilVN-0.1.2.exe
+sha256=e1bb214753931bbcf2cd9677a59bca8b80013f7395c4c23c2b39529d914c5be6
+notes=Sửa lỗi gõ “window” ra “wwindow” khi bấm w hai lần.
