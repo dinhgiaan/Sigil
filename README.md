@@ -162,6 +162,6 @@ Sigil đang được phát triển và chưa thử trên nhiều loại máy, n�
 - **Gặp lỗi hoặc có ý tưởng:** mở một [Issue](https://github.com/dinhgiaan/Sigil/issues), ghi rõ phiên bản Sigil, phiên bản Windows và app bạn đang gõ.
 - **Muốn sửa nội dung:** fork kho này rồi gửi Pull Request. Mọi thay đổi đều được chủ kho xem trước khi đưa vào.
 
-Kho này chứa bản phát hành và tài liệu, chưa kèm mã nguồn.
+Kho này chứa bản phát hành và tài liệu, chưa kèm mã nguồn. Danh sách từ tiếng Anh trong app lấy từ SCOWL, xem [nguồn dữ liệu](docs/nguon-du-lieu.md).
 
 © Đinh Gia Ân

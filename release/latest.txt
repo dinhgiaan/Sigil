@@ -1,4 +1,4 @@
-version=0.1.2
-file=SigilVN-0.1.2.exe
-sha256=e1bb214753931bbcf2cd9677a59bca8b80013f7395c4c23c2b39529d914c5be6
-notes=Sửa lỗi gõ “window” ra “wwindow” khi bấm w hai lần.
+version=0.1.3
+file=SigilVN-0.1.3.exe
+sha256=8699f1db7c41c3cf76789dc6730ca05abc1232ec7d35c4624da5d3bac397e643
+notes=Hết dư chữ khi bỏ dấu, như “dasshboard”, “tesst”. Giữ đúng “class”, “loss”, “taxi”.
