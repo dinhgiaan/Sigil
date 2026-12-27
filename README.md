@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="docs/images/antype.svg" width="112" alt="Logo AnType">
+<img src="docs/images/sigil.svg" width="112" alt="Logo Sigil">
 
-# AnType
+# Sigil
 
-**Bộ gõ tiếng Việt gọn nhẹ cho Windows, hiểu lúc nào bạn gõ chữ, lúc nào bạn gõ lệnh và lúc nào bạn chơi game.**
+**Mỗi dấu là một ấn ký.** Bộ gõ tiếng Việt gọn nhẹ cho Windows, hiểu lúc nào bạn gõ chữ, lúc nào bạn gõ lệnh và lúc nào bạn chơi game.
 
-[![Phiên bản](https://img.shields.io/github/v/release/dinhgiaan/AnType?label=phi%C3%AAn%20b%E1%BA%A3n&color=FF5A36)](https://github.com/dinhgiaan/AnType/releases/latest)
+[![Phiên bản](https://img.shields.io/github/v/release/dinhgiaan/Sigil?label=phi%C3%AAn%20b%E1%BA%A3n&color=FF5A36)](https://github.com/dinhgiaan/Sigil/releases/latest)
 ![Windows 10 và 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1F47C7)
 
-[**Tải AnType.exe**](https://github.com/dinhgiaan/AnType/releases/latest/download/AnType.exe) · [Các bản phát hành](https://github.com/dinhgiaan/AnType/releases) · [Báo lỗi](https://github.com/dinhgiaan/AnType/issues)
+[**Tải SigilVN.exe**](https://github.com/dinhgiaan/Sigil/releases/latest/download/SigilVN.exe) · [Các bản phát hành](https://github.com/dinhgiaan/Sigil/releases) · [Báo lỗi](https://github.com/dinhgiaan/Sigil/issues)
 
-<img src="docs/images/go-thu.gif" width="820" alt="Gõ Telex trong AnType ra câu Tôi đang học tiếng Việt">
+<img src="docs/images/go-thu.gif" width="820" alt="Gõ Telex trong Sigil ra câu Tôi đang học tiếng Việt">
 
 </div>
 
@@ -31,31 +31,31 @@
 | | |
 |---|---|
 | **Một file duy nhất** | Chưa tới 1 MB, không cần cài đặt hay thêm phần mềm nào khác. |
-| **Nhớ theo từng app** | Zalo có dấu, app khác không dấu. Chuyển cửa sổ là AnType tự đổi theo. |
+| **Nhớ theo từng app** | Zalo có dấu, app khác không dấu. Chuyển cửa sổ là Sigil tự đổi theo. |
 | **Yên lặng khi gõ lệnh** | Tự tắt dấu trong cmd, PowerShell và Windows Terminal. |
 | **Hiểu game** | Tự tắt dấu khi chơi, có thể bật dấu riêng cho khung chat. |
 | **Sửa câu quên bật dấu** | Lỡ gõ `Tooi ddang hocj`? Một phím là thành `Tôi đang học`. |
-| **Logo theo ý bạn** | 8 mẫu có sẵn, đổi từng màu hoặc dùng ảnh riêng. |
+| **Logo theo ý bạn** | 3 mẫu có sẵn, đổi màu hoặc dùng ảnh riêng. |
 
 ## Cài đặt
 
 **Yêu cầu:** Windows 10 hoặc 11, bản 64-bit.
 
-1. Tải [`AnType.exe`](https://github.com/dinhgiaan/AnType/releases/latest/download/AnType.exe) và để vào một thư mục cố định, ví dụ `Documents\AnType`.
+1. Tải [`SigilVN.exe`](https://github.com/dinhgiaan/Sigil/releases/latest/download/SigilVN.exe) và để vào một thư mục cố định, ví dụ `Documents\Sigil`.
 2. Thoát bộ gõ khác nếu đang chạy (UniKey, EVKey, OpenKey…). Hai bộ gõ chạy cùng lúc sẽ làm chữ bị lặp.
-3. Mở `AnType.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ.
+3. Mở `SigilVN.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ.
 
 > [!NOTE]
-> AnType chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**.
+> Sigil chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**.
 
 ## Bắt đầu nhanh
 
 | Muốn | Làm |
 |---|---|
-| Bật hoặc tắt dấu | Bấm `Ctrl` + `Shift`, hoặc bấm biểu tượng AnType cạnh đồng hồ |
+| Bật hoặc tắt dấu | Bấm `Ctrl` + `Shift`, hoặc bấm biểu tượng Sigil cạnh đồng hồ |
 | Lấy lại chữ gốc, ví dụ `lít` về `list` | Bấm `Esc` ngay sau khi gõ |
 | Thêm dấu cho câu vừa gõ khi quên bật | Bấm `Ctrl` + `Alt` + `Z`, bấm lần nữa để trở về |
-| Mở cài đặt | Bấm chuột phải vào biểu tượng, chọn **Cài đặt…** |
+| Mở cài đặt | Bấm chuột phải vào biểu tượng, chọn **Cài đặt** |
 
 Mọi phím tắt đều đổi được trong cài đặt.
 
@@ -76,42 +76,42 @@ Mọi phím tắt đều đổi được trong cài đặt.
 
 ### Kiểu gõ
 
-Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt như `google` tự trở về chữ gốc. Từ nào bạn lấy lại hai lần, AnType sẽ nhớ giúp.
+Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt như `google` tự trở về chữ gốc. Từ nào bạn lấy lại hai lần, Sigil sẽ nhớ giúp.
 
 <img src="docs/images/kieu-go.png" width="820" alt="Trang Kiểu gõ">
 
 ### Bật và tắt dấu
 
-Phím tắt nào cũng được, bấm vào ô rồi bấm tổ hợp bạn muốn. **Âm thanh 2 chiều** cho lúc bật và lúc tắt mỗi bên một tiếng, tắt đi thì cả hai dùng chung một tiếng. Bạn dùng tiếng có sẵn hoặc file riêng.
+Phím tắt nào cũng được, bấm vào ô rồi bấm tổ hợp bạn muốn. **Âm thanh 2 chiều** cho lúc bật và lúc tắt mỗi bên một tiếng, tắt đi thì cả hai dùng chung một tiếng. Bạn dùng tiếng có sẵn hoặc file riêng. Mỗi lần chuyển, một thanh nhỏ hiện ngay trên thanh taskbar rồi tự tắt.
 
 <img src="docs/images/bat-tat.png" width="820" alt="Trang Bật và tắt dấu đang mở danh sách tiếng">
 
 ### Theo từng app
 
-Mỗi app có chế độ riêng và được nhớ cho lần sau. Các cửa sổ gõ lệnh mặc định không dấu.
+Mỗi app có chế độ riêng và được nhớ cho lần sau. Các cửa sổ gõ lệnh mặc định không dấu. Bấm **Thêm app** để tìm và chọn nhiều app một lần.
 
 <img src="docs/images/theo-app.png" width="820" alt="Trang Theo từng app với Zalo, Word, Telegram và Windows Terminal">
 
 ### Chơi game
 
-Khi vào game, dấu tự tắt để phím W, A, S, D, Q, E, R hoạt động bình thường. Với Liên Minh Huyền Thoại và Đột Kích, bạn có thể bật thêm **Chat có dấu**: bấm `Enter` mở chat thì có dấu, gửi xong thì tắt.
+Khi vào game, dấu tự tắt để phím W, A, S, D, Q, E, R hoạt động bình thường. Game chạy toàn màn hình được nhận ra tự động, game chạy trong cửa sổ thì bạn bấm **Thêm game**. Mỗi game có thể bật thêm **Chat có dấu**: bấm `Enter` mở chat thì có dấu, gửi xong thì tắt.
 
 <img src="docs/images/choi-game.png" width="820" alt="Trang Chơi game">
 
 > [!WARNING]
-> Chat có dấu mặc định tắt. Khi bật, AnType gửi phím vào game và phần chống gian lận có thể thấy việc này. Bạn tự cân nhắc trước khi dùng.
+> Chat có dấu mặc định tắt. Khi bật, Sigil gửi phím vào game và phần chống gian lận có thể thấy việc này. Bạn tự cân nhắc trước khi dùng.
 
 ### Logo
 
-Chọn mẫu, hình, nền và màu. Biểu tượng cạnh đồng hồ đổi theo ngay.
+Chọn một trong ba logo rồi đổi màu theo ý bạn. Biểu tượng cạnh đồng hồ đổi theo ngay.
 
-<img src="docs/images/logo.png" width="820" alt="Trang Logo với tám mẫu có sẵn">
+<img src="docs/images/logo.png" width="820" alt="Trang Logo với ba mẫu có sẵn">
 
-### Sáng và tối
+### Hướng dẫn trong app
 
-Chọn giao diện sáng, tối hoặc theo Windows.
+Trang **Giới thiệu** có hướng dẫn nhanh. Phím tắt ghi ở đó luôn là phím bạn đang đặt.
 
-<img src="docs/images/nang-cao.png" width="820" alt="Trang Nâng cao ở giao diện tối">
+<img src="docs/images/huong-dan.png" width="820" alt="Ngăn Hướng dẫn nhanh mở bên phải trang Giới thiệu">
 
 ## Bảng mã
 
@@ -126,11 +126,11 @@ Bảng mã là cách máy tính lưu chữ có dấu. Hầu hết mọi người
 
 ## Cập nhật và gỡ bỏ
 
-**Cập nhật:** AnType tự kiểm tra bản mới khi mở. Bạn bấm **Cập nhật ngay**, app tải về, kiểm tra mã SHA-256, thay file cũ rồi mở lại. Cài đặt được giữ nguyên.
+**Cập nhật:** Sigil tự kiểm tra bản mới khi mở. Bạn bấm **Cập nhật ngay**, app tải về, kiểm tra mã SHA-256, thay file cũ rồi mở lại. Cài đặt được giữ nguyên.
 
-<img src="docs/images/cap-nhat.png" width="820" alt="Trang Cập nhật">
+<img src="docs/images/gioi-thieu.png" width="820" alt="Trang Giới thiệu với phiên bản đang dùng và nút kiểm tra cập nhật">
 
-**Gỡ bỏ:** tắt **Mở cùng Windows** trong cài đặt, bấm chuột phải vào biểu tượng chọn **Thoát**, rồi xoá `AnType.exe` và thư mục `%APPDATA%\AnType`.
+**Gỡ bỏ:** tắt **Mở cùng Windows** trong cài đặt, bấm chuột phải vào biểu tượng chọn **Thoát**, rồi xoá `SigilVN.exe` và thư mục `%APPDATA%\Sigil`.
 
 ## Câu hỏi thường gặp
 
@@ -149,17 +149,19 @@ Windows không cho app thường gửi phím vào app chạy quyền Admin. Mở
 </details>
 
 <details>
-<summary><b>AnType có dùng mạng không?</b></summary>
+<summary><b>Sigil có dùng mạng không?</b></summary>
 
-Có, để kiểm tra và tải bản cập nhật từ kho GitHub này. Bạn tắt được phần tự kiểm tra trong mục **Cập nhật**.
+Có, để kiểm tra và tải bản cập nhật từ kho GitHub này. Bạn tắt được phần tự kiểm tra trong mục **Giới thiệu**.
 
 </details>
 
 ## Góp ý và đóng góp
 
-AnType đang được phát triển và chưa thử trên nhiều loại máy, nên góp ý của bạn rất có ích.
+Sigil đang được phát triển và chưa thử trên nhiều loại máy, nên góp ý của bạn rất có ích.
 
-- **Gặp lỗi hoặc có ý tưởng:** mở một [Issue](https://github.com/dinhgiaan/AnType/issues), ghi rõ phiên bản AnType, phiên bản Windows và app bạn đang gõ.
+- **Gặp lỗi hoặc có ý tưởng:** mở một [Issue](https://github.com/dinhgiaan/Sigil/issues), ghi rõ phiên bản Sigil, phiên bản Windows và app bạn đang gõ.
 - **Muốn sửa nội dung:** fork kho này rồi gửi Pull Request. Mọi thay đổi đều được chủ kho xem trước khi đưa vào.
 
 Kho này chứa bản phát hành và tài liệu, chưa kèm mã nguồn.
+
+© Đinh Gia Ân

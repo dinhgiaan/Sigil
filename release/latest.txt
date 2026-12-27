@@ -1,4 +1,4 @@
-version=0.2.0
-file=AnType-0.2.0.exe
-sha256=06b1d3f82da602c794bb0957f8332c1bff6ea871407b23ef8d879d3ce693e2b2
-notes=Cuộn và rê chuột mượt hơn, giao diện gọn hơn 20%, danh sách chọn mới, công tắc Âm thanh 2 chiều, sửa lỗi đổi phím tắt không nhận, logo không nền.
+version=0.1.0
+file=SigilVN-0.1.0.exe
+sha256=4cbcfb83c31ff2ea693e9ee1f43f1f52ffe1020ea25c48340e01bb08589b8977
+notes=Bản đầu tiên của Sigil.
