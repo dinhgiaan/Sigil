@@ -46,7 +46,7 @@
 3. Mở `AnType.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ.
 
 > [!NOTE]
-> AnType chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**. Mã SHA-256 nằm cạnh file trong trang [Releases](https://github.com/dinhgiaan/AnType/releases) để bạn đối chiếu.
+> AnType chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**.
 
 ## Bắt đầu nhanh
 
@@ -80,6 +80,12 @@ Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt nh
 
 <img src="docs/images/kieu-go.png" width="820" alt="Trang Kiểu gõ">
 
+### Bật và tắt dấu
+
+Phím tắt nào cũng được, bấm vào ô rồi bấm tổ hợp bạn muốn. **Âm thanh 2 chiều** cho lúc bật và lúc tắt mỗi bên một tiếng, tắt đi thì cả hai dùng chung một tiếng. Bạn dùng tiếng có sẵn hoặc file riêng.
+
+<img src="docs/images/bat-tat.png" width="820" alt="Trang Bật và tắt dấu đang mở danh sách tiếng">
+
 ### Theo từng app
 
 Mỗi app có chế độ riêng và được nhớ cho lần sau. Các cửa sổ gõ lệnh mặc định không dấu.
@@ -101,9 +107,9 @@ Chọn mẫu, hình, nền và màu. Biểu tượng cạnh đồng hồ đổi 
 
 <img src="docs/images/logo.png" width="820" alt="Trang Logo với tám mẫu có sẵn">
 
-### Sáng, tối và nhiều hơn nữa
+### Sáng và tối
 
-Giao diện sáng, tối hoặc theo Windows. Có âm thanh riêng cho lúc bật và lúc tắt dấu, dùng tiếng có sẵn hoặc file của bạn.
+Chọn giao diện sáng, tối hoặc theo Windows.
 
 <img src="docs/images/nang-cao.png" width="820" alt="Trang Nâng cao ở giao diện tối">
 
@@ -121,6 +127,8 @@ Bảng mã là cách máy tính lưu chữ có dấu. Hầu hết mọi người
 ## Cập nhật và gỡ bỏ
 
 **Cập nhật:** AnType tự kiểm tra bản mới khi mở. Bạn bấm **Cập nhật ngay**, app tải về, kiểm tra mã SHA-256, thay file cũ rồi mở lại. Cài đặt được giữ nguyên.
+
+<img src="docs/images/cap-nhat.png" width="820" alt="Trang Cập nhật">
 
 **Gỡ bỏ:** tắt **Mở cùng Windows** trong cài đặt, bấm chuột phải vào biểu tượng chọn **Thoát**, rồi xoá `AnType.exe` và thư mục `%APPDATA%\AnType`.
 

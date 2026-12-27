@@ -1,4 +1,4 @@
-version=0.1.0
-file=AnType-0.1.0.exe
-sha256=528861fdec8f64621122150ff9bd2be8b89c0dd962cbc0731658979067138c86
-notes=Bản phát hành đầu tiên.
+version=0.2.0
+file=AnType-0.2.0.exe
+sha256=06b1d3f82da602c794bb0957f8332c1bff6ea871407b23ef8d879d3ce693e2b2
+notes=Cuộn và rê chuột mượt hơn, giao diện gọn hơn 20%, danh sách chọn mới, công tắc Âm thanh 2 chiều, sửa lỗi đổi phím tắt không nhận, logo không nền.
