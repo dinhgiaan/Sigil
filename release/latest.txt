@@ -1,4 +1,4 @@
-version=0.4.0
-file=AnType-0.4.0.exe
-sha256=a8d05cbb05d6c85f971d1fcad10e8a46a92a299b51bfee77fd780362903a14c3
-notes=Tự tắt dấu trong cmd và PowerShell, hiệu ứng mượt, cửa sổ mở giữa màn hình, giải thích từng bảng mã.
+version=0.1.0
+file=AnType-0.1.0.exe
+sha256=f03d10f38ffe599a510411293a51edd91e238217b7cd5b02c1cbe5c786854e84
+notes=Bản phát hành đầu tiên.
