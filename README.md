@@ -6,10 +6,10 @@
 
 **Bộ gõ tiếng Việt gọn nhẹ cho Windows, hiểu lúc nào bạn gõ chữ, lúc nào bạn gõ lệnh và lúc nào bạn chơi game.**
 
-![Phiên bản 0.1.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.1.0-0F6BFF)
+[![Phiên bản](https://img.shields.io/github/v/release/dinhgiaan/AnType?label=phi%C3%AAn%20b%E1%BA%A3n&color=FF5A36)](https://github.com/dinhgiaan/AnType/releases/latest)
 ![Windows 10 và 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1F47C7)
 
-[**Tải AnType.exe**](https://github.com/dinhgiaan/AnType/raw/main/release/AnType.exe) · [Các bản phát hành](https://github.com/dinhgiaan/AnType/releases) · [Báo lỗi](https://github.com/dinhgiaan/AnType/issues)
+[**Tải AnType.exe**](https://github.com/dinhgiaan/AnType/releases/latest/download/AnType.exe) · [Các bản phát hành](https://github.com/dinhgiaan/AnType/releases) · [Báo lỗi](https://github.com/dinhgiaan/AnType/issues)
 
 <img src="docs/images/go-thu.gif" width="820" alt="Gõ Telex trong AnType ra câu Tôi đang học tiếng Việt">
 
@@ -41,12 +41,12 @@
 
 **Yêu cầu:** Windows 10 hoặc 11, bản 64-bit.
 
-1. Tải [`AnType.exe`](https://github.com/dinhgiaan/AnType/raw/main/release/AnType.exe) và để vào một thư mục cố định, ví dụ `Documents\AnType`.
+1. Tải [`AnType.exe`](https://github.com/dinhgiaan/AnType/releases/latest/download/AnType.exe) và để vào một thư mục cố định, ví dụ `Documents\AnType`.
 2. Thoát bộ gõ khác nếu đang chạy (UniKey, EVKey, OpenKey…). Hai bộ gõ chạy cùng lúc sẽ làm chữ bị lặp.
 3. Mở `AnType.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ.
 
 > [!NOTE]
-> AnType chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**. Mã SHA-256 của bản mới nhất có trong [`latest.txt`](release/latest.txt) để bạn đối chiếu.
+> AnType chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**. Mã SHA-256 nằm cạnh file trong trang [Releases](https://github.com/dinhgiaan/AnType/releases) để bạn đối chiếu.
 
 ## Bắt đầu nhanh
 
