@@ -9,7 +9,7 @@
 [![Phiên bản](https://img.shields.io/github/v/release/dinhgiaan/Sigil?label=phi%C3%AAn%20b%E1%BA%A3n&color=FF5A36)](https://github.com/dinhgiaan/Sigil/releases/latest)
 ![Windows 10 và 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1F47C7)
 
-[**Tải SigilVN.exe**](https://github.com/dinhgiaan/Sigil/releases/latest/download/SigilVN.exe) · [Các bản phát hành](https://github.com/dinhgiaan/Sigil/releases) · [Báo lỗi](https://github.com/dinhgiaan/Sigil/issues)
+[**Tải SigilVN.exe**](https://github.com/dinhgiaan/Sigil/releases/latest) · [Các bản phát hành](https://github.com/dinhgiaan/Sigil/releases) · [Báo lỗi](https://github.com/dinhgiaan/Sigil/issues)
 
 <img src="docs/images/go-thu.gif" width="820" alt="Gõ Telex trong Sigil ra câu Tôi đang học tiếng Việt">
 
@@ -41,9 +41,9 @@
 
 **Yêu cầu:** Windows 10 hoặc 11, bản 64-bit.
 
-1. Tải [`SigilVN.exe`](https://github.com/dinhgiaan/Sigil/releases/latest/download/SigilVN.exe) và để vào một thư mục cố định, ví dụ `Documents\Sigil`.
+1. Tải [`SigilVN.exe`](https://github.com/dinhgiaan/Sigil/releases/latest) và để vào một thư mục cố định, ví dụ `Documents\Sigil`.
 2. Thoát bộ gõ khác nếu đang chạy (UniKey, EVKey, OpenKey…). Hai bộ gõ chạy cùng lúc sẽ làm chữ bị lặp.
-3. Mở `SigilVN.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ.
+3. Mở `SigilVN.exe`. Biểu tượng nằm ở góc phải thanh taskbar, cạnh đồng hồ. Lần sau chỉ cần bấm phím Windows rồi gõ `Sigil`.
 
 > [!NOTE]
 > Sigil chưa có chữ ký số nên Windows SmartScreen có thể cảnh báo ở lần mở đầu tiên. Nếu bạn tải file từ đúng trang này, bấm **More info** rồi **Run anyway**.
@@ -82,13 +82,13 @@ Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt nh
 
 ### Bật và tắt dấu
 
-Phím tắt nào cũng được, bấm vào ô rồi bấm tổ hợp bạn muốn. **Âm thanh 2 chiều** cho lúc bật và lúc tắt mỗi bên một tiếng, tắt đi thì cả hai dùng chung một tiếng. Bạn dùng tiếng có sẵn hoặc file riêng. Mỗi lần chuyển, một thanh nhỏ hiện ngay trên thanh taskbar rồi tự tắt.
+Phím tắt nào cũng được, bấm vào ô rồi bấm tổ hợp bạn muốn. **Âm thanh 2 chiều** cho lúc bật và lúc tắt mỗi bên một tiếng, tắt đi thì cả hai dùng chung một tiếng. Bạn dùng tiếng có sẵn hoặc file riêng. Mỗi lần chuyển, một thanh nhỏ hiện ở góc phải dưới màn hình rồi tự tắt.
 
 <img src="docs/images/bat-tat.png" width="820" alt="Trang Bật và tắt dấu đang mở danh sách tiếng">
 
 ### Theo từng app
 
-Mỗi app có chế độ riêng và được nhớ cho lần sau. Các cửa sổ gõ lệnh mặc định không dấu. Bấm **Thêm app** để tìm và chọn nhiều app một lần.
+Mỗi app có chế độ riêng và được nhớ cho lần sau. Các cửa sổ gõ lệnh mặc định không dấu. Bấm **Thêm app** để tìm và chọn nhiều app một lần. Mỗi app chỉ nằm ở một nơi: thêm vào **Chơi game** thì app rời danh sách này.
 
 <img src="docs/images/theo-app.png" width="820" alt="Trang Theo từng app với Zalo, Word, Telegram và Windows Terminal">
 
@@ -130,7 +130,7 @@ Bảng mã là cách máy tính lưu chữ có dấu. Hầu hết mọi người
 
 <img src="docs/images/gioi-thieu.png" width="820" alt="Trang Giới thiệu với phiên bản đang dùng và nút kiểm tra cập nhật">
 
-**Gỡ bỏ:** tắt **Mở cùng Windows** trong cài đặt, bấm chuột phải vào biểu tượng chọn **Thoát**, rồi xoá `SigilVN.exe` và thư mục `%APPDATA%\Sigil`.
+**Gỡ bỏ:** tắt **Mở cùng Windows** trong cài đặt, bấm chuột phải vào biểu tượng chọn **Thoát**, rồi xoá `SigilVN.exe`, thư mục `%APPDATA%\Sigil` và lối tắt **Sigil** trong Start Menu.
 
 ## Câu hỏi thường gặp
 
