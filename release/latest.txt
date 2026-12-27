@@ -1,4 +1,4 @@
 version=0.1.0
 file=AnType-0.1.0.exe
-sha256=f03d10f38ffe599a510411293a51edd91e238217b7cd5b02c1cbe5c786854e84
+sha256=528861fdec8f64621122150ff9bd2be8b89c0dd962cbc0731658979067138c86
 notes=Bản phát hành đầu tiên.
