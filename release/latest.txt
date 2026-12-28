@@ -1,4 +1,4 @@
-version=0.1.5
-file=SigilVN-0.1.5.exe
-sha256=8c20840f3641a7541be4b33bfeb1738082c85aa665cb584cf7af43188e5e1dbf
-notes=Taskbar và Start Menu dùng logo mặc định cố định. Logo bạn chọn hiện ở cạnh đồng hồ và trong app.
+version=0.1.6
+file=SigilVN-0.1.6.exe
+sha256=bc1bf7d59e4b2bfaf1652ccb481aa894e3b70534ed6d935f66cd0cb17bc12e2b
+notes=Từ tiếng Anh như “background”, “dashboard” không còn bị dấu giữa chừng khi đang gõ.

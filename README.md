@@ -76,7 +76,7 @@ Mọi phím tắt đều đổi được trong cài đặt.
 
 ### Kiểu gõ
 
-Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt như `google` tự trở về chữ gốc. Từ nào bạn lấy lại hai lần, Sigil sẽ nhớ giúp.
+Telex, VNI hoặc Telex đơn giản. Từ không đúng vần tiếng Việt như `google`, `background` tự trở về chữ gốc ngay khi đang gõ. Từ nào bạn lấy lại hai lần, Sigil sẽ nhớ giúp.
 
 <img src="docs/images/kieu-go.png" width="820" alt="Trang Kiểu gõ">
 
