@@ -1,4 +1,4 @@
-version=0.1.4
-file=SigilVN-0.1.4.exe
-sha256=a9e4f0c5601d3109135af3964b805650d54c767e9a81e0e583b654a1688e4eb7
-notes=Đổi logo thì taskbar đổi theo. Theo từng app không còn ghi các phần của Windows.
+version=0.1.5
+file=SigilVN-0.1.5.exe
+sha256=8c20840f3641a7541be4b33bfeb1738082c85aa665cb584cf7af43188e5e1dbf
+notes=Taskbar và Start Menu dùng logo mặc định cố định. Logo bạn chọn hiện ở cạnh đồng hồ và trong app.

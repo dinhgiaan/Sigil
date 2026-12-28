@@ -103,7 +103,7 @@ Khi vào game, dấu tự tắt để phím W, A, S, D, Q, E, R hoạt động b
 
 ### Logo
 
-Chọn một trong ba logo rồi đổi màu theo ý bạn. Biểu tượng cạnh đồng hồ đổi theo ngay.
+Chọn một trong ba logo rồi đổi màu theo ý bạn. Biểu tượng cạnh đồng hồ và logo trong app đổi theo ngay, còn taskbar và Start Menu luôn dùng logo mặc định.
 
 <img src="docs/images/logo.png" width="820" alt="Trang Logo với ba mẫu có sẵn">
 
