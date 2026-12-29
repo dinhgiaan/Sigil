@@ -35,7 +35,7 @@
 | **Yên lặng khi gõ lệnh** | Tự tắt dấu trong cmd, PowerShell và Windows Terminal. |
 | **Hiểu game** | Tự tắt dấu khi chơi, có thể bật dấu riêng cho khung chat. |
 | **Sửa câu quên bật dấu** | Lỡ gõ `Tooi ddang hocj`? Một phím là thành `Tôi đang học`. |
-| **Logo theo ý bạn** | 3 mẫu có sẵn, đổi màu hoặc dùng ảnh riêng. |
+| **Logo theo ý bạn** | 3 mẫu có sẵn, đổi màu, thêm viền hoặc dùng ảnh riêng. |
 
 ## Cài đặt
 
@@ -103,7 +103,7 @@ Khi vào game, dấu tự tắt để phím W, A, S, D, Q, E, R hoạt động b
 
 ### Logo
 
-Chọn một trong ba logo rồi đổi màu theo ý bạn. Biểu tượng cạnh đồng hồ và logo trong app đổi theo ngay, còn taskbar và Start Menu luôn dùng logo mặc định.
+Chọn một trong ba logo rồi đổi màu nét chính, điểm nhấn và viền theo ý bạn. Biểu tượng cạnh đồng hồ và logo trong app đổi theo ngay, còn taskbar và Start Menu luôn dùng logo mặc định.
 
 <img src="docs/images/logo.png" width="820" alt="Trang Logo với ba mẫu có sẵn">
 

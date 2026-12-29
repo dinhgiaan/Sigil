@@ -1,4 +1,4 @@
-version=0.1.6
-file=SigilVN-0.1.6.exe
-sha256=bc1bf7d59e4b2bfaf1652ccb481aa894e3b70534ed6d935f66cd0cb17bc12e2b
-notes=Từ tiếng Anh như “background”, “dashboard” không còn bị dấu giữa chừng khi đang gõ.
+version=0.1.7
+file=SigilVN-0.1.7.exe
+sha256=482ec5744f0c6f61f78720b8a6d49f0b06cfbcc68408bf8c14fa2c94f83809b1
+notes=Logo có thêm viền quanh hình, chọn được màu.
