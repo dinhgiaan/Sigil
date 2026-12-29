@@ -1,4 +1,4 @@
-version=0.2.0
-file=SigilVN-0.2.0.exe
-sha256=f88a78eccc3ceff061712434288f6c849b38b35f139da609ebeaa1276a91d4ff
-notes=Giao diện mới, bảng phím gõ dấu và chuyển động nhẹ.
+version=0.2.1
+file=SigilVN-0.2.1.exe
+sha256=ebd50a43136b659e565ad5a9a02b16ab71e7d260923752897dd3187d9a5bf2df
+notes=Sửa "tass" không ra "tas" và hiện đủ phím tắt dài.
