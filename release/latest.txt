@@ -1,4 +1,4 @@
-version=0.1.7
-file=SigilVN-0.1.7.exe
-sha256=482ec5744f0c6f61f78720b8a6d49f0b06cfbcc68408bf8c14fa2c94f83809b1
-notes=Logo có thêm viền quanh hình, chọn được màu.
+version=0.2.0
+file=SigilVN-0.2.0.exe
+sha256=f88a78eccc3ceff061712434288f6c849b38b35f139da609ebeaa1276a91d4ff
+notes=Giao diện mới, bảng phím gõ dấu và chuyển động nhẹ.
