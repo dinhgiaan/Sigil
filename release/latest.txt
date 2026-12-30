@@ -1,4 +1,4 @@
-version=0.2.1
-file=SigilVN-0.2.1.exe
-sha256=ebd50a43136b659e565ad5a9a02b16ab71e7d260923752897dd3187d9a5bf2df
-notes=Sửa "tass" không ra "tas" và hiện đủ phím tắt dài.
+version=0.2.2
+file=SigilVN-0.2.2.exe
+sha256=04c53990cd611182cae86c2593468992a88e55593ea6f9ff841dbe7f1126dd5d
+notes=Chạy sớm hơn khi mở máy, và báo khi bị Windows chặn.
