@@ -1,4 +1,4 @@
-version=0.2.2
-file=SigilVN-0.2.2.exe
-sha256=04c53990cd611182cae86c2593468992a88e55593ea6f9ff841dbe7f1126dd5d
-notes=Chạy sớm hơn khi mở máy, và báo khi bị Windows chặn.
+version=0.2.3
+file=SigilVN-0.2.3.exe
+sha256=bef6b94a86432c2ddaea5ee819db885ee17663b0093e02bfb726f64e5e61a6c5
+notes=Bấm phím dấu lần hai là bỏ dấu, cho mọi từ. Gõ tiếng Anh ít bị nhầm hơn.
